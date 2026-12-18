@@ -1,0 +1,3 @@
+# Netlify: serve the generated site/ folder (not the project root)
+[build]
+  publish = "site"

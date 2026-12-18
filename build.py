@@ -20,7 +20,7 @@ PHONE = ""            # e.g. "+91 98XXX XXXXX"
 EMAIL = ""            # e.g. "info@yourdomain.com"
 WHATSAPP = ""         # digits only, with country code, e.g. "9198XXXXXXXX" (floating button appears once set)
 ADDRESS = ""          # full office / factory address
-SITE_URL = "https://www.YOUR-DOMAIN.com"          # used for canonical URLs + sitemap
+SITE_URL = "https://vighnaharta-manufacturing.netlify.app"          # used for canonical URLs + sitemap
 FORM_ACTION = "https://formspree.io/f/YOUR_FORM_ID"  # Formspree endpoint for the enquiry form
 
 COMPANY = "Vighnaharta Glass"
